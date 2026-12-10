@@ -2,6 +2,8 @@
 {
     public static class RangeLastWord
     {
+        //https://leetcode.com/problems/length-of-last-word/
+
         public static int LengthOfLastWord(string s)
         {
             string[] a = s.Trim().Split(' ');
