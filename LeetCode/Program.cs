@@ -7,11 +7,15 @@ namespace LeetCode
     {
         public static void Main(string[] args)
         {
-            var t3 = new TreeNode(3);
-            var t2 = new TreeNode(2, t3);
-            var t1 = new TreeNode(1, null, t2);
+            var p3 = new TreeNode(3);
+            var p2 = new TreeNode(2);
+            var p1 = new TreeNode(1, p2);
 
-            BinaryTreeInorderTraversal.InorderTraversal(t1);
+            var q3 = new TreeNode(2);
+            var q2 = new TreeNode(2);
+            var q1 = new TreeNode(1, null, q3);
+
+            SameTree.IsSameTree(p1, q1);
         }
     }
 }
