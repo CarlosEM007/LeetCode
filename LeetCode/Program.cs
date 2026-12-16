@@ -7,18 +7,13 @@ namespace LeetCode
     {
         public static void Main(string[] args)
         {
-            var p7 = new TreeNode(4);
-            var p6 = new TreeNode(4);
+            var p5 = new TreeNode(7);
+            var p4 = new TreeNode(15);
+            var p3 = new TreeNode(20, p4, p5);
+            var p2 = new TreeNode(9);
+            var p1 = new TreeNode(3, p2, p3);
 
-            var p5 = new TreeNode(3);
-            var p4 = new TreeNode(3);
-            var p3 = new TreeNode(2, null, p5);
-            var p2 = new TreeNode(2, null, p4);
-            var p1 = new TreeNode(1, p2, p3);
-
-            var p0 = new TreeNode();
-
-            SymmetricTree.IsSymmetric(p0);
+            MaximumDepthOfBinaryTree.MaxDepth(p1);
         }
     }
 }
