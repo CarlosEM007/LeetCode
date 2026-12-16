@@ -7,7 +7,11 @@ namespace LeetCode
     {
         public static void Main(string[] args)
         {
-            Solution.RemoveElement([0, 3, 1, 1, 0, 1, 3, 0, 3, 3, 1, 1], 1);
+            var t3 = new TreeNode(3);
+            var t2 = new TreeNode(2, t3);
+            var t1 = new TreeNode(1, null, t2);
+
+            BinaryTreeInorderTraversal.InorderTraversal(t1);
         }
     }
 }
